@@ -1,3 +1,7 @@
+# Deprecation Notice
+
+As of Dec 17, 2026, we have deprecated this solution in favor of [Crusoe Managed Slurm](https://docs.crusoe.ai/orchestration/slurm/). This solution will remain available in a read-only mode; however, we are not able to provide ongoing maintenance for this solution. 
+
 # Terraform SLURM Solution
 This repository creates a high-availability
 [SLURM](https://slurm.schedmd.com/quickstart.html) cluster on Crusoe Cloud. It is given as a working example only and is not a supported Crusoe product.
